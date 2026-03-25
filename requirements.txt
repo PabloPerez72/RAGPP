@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+chromadb
+pypdf
+python-dotenv
+langchain-community
+langchain-chroma
+
+Flask
+gunicorn

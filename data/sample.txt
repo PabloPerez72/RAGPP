@@ -1,0 +1,11 @@
+El Proyecto Eproject BI
+Eproject BI es una iniciativa innovadora que busca democratizar el acceso a la inteligencia empresarial (Business Intelligence).
+Nuestra misión es ayudar a las pequeñas y medianas empresas a comprender sus datos de forma sencialla.
+El CEO actual de Eproject BI es Pablo Pérez, quien fundó la compañía en el año 2023.
+
+Nuestros servicios incluyen:
+- Consultoría en datos.
+- Creación de dashboards interactivos.
+- Implementación de chatbots basados en RAG para soporte interno.
+
+Nuestros clientes principales están ubicados en América Latina y España.
